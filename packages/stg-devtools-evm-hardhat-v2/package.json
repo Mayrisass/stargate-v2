@@ -44,7 +44,7 @@
     "ts-node": "^10.9.1",
     "tsup": "^8.0.1",
     "typescript": "~5.6.3",
-    "zod": "~3.22.4"
+    "zod": "~4.6.6"
   },
   "peerDependencies": {
     "@layerzerolabs/devtools": "~1.0.1",
@@ -60,7 +60,7 @@
     "@layerzerolabs/ua-devtools-evm-hardhat": "^0.3.19",
     "@stargatefinance/stg-definitions-v2": "^7.0.1",
     "@stargatefinance/stg-devtools-v2": "~10.0.1",
-    "zod": "~3.22.4"
+    "zod": "~4.6.6"
   },
   "publishConfig": {
     "access": "public"
